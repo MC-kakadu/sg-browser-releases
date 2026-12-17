@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>슬기 브라우저 · Seulgi Browser</title>
+<meta name="description" content="AI 에이전트가 웹 일을 대신하는 무료 데스크톱 브라우저. A free desktop browser with a built-in AI agent.">
+<link rel="icon" href="img/favicon.png">
+<meta property="og:title" content="슬기 브라우저 · Seulgi Browser">
+<meta property="og:description" content="AI 에이전트가 웹 일을 대신하는 브라우저 · The browser with an AI agent">
+<meta property="og:image" content="img/icon.png">
+<style>
+:root{--ink:#1d2433;--sub:#5b6478;--line:#e4e7ef;--bg:#f7f8fc;--brand:#3b5bdb;--brand2:#7048e8;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:var(--brand)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{display:flex;align-items:center;gap:12px;padding:18px 0}
+nav img{width:36px;height:36px;border-radius:9px}
+nav b{font-size:18px}
+nav .sp{flex:1}
+nav a.l{color:var(--sub);text-decoration:none;font-size:15px}
+.lang{border:1px solid var(--line);background:#fff;border-radius:8px;padding:5px 10px;font-size:14px;cursor:pointer;color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding:56px 0 40px}
+.hero h1{font-size:46px;line-height:1.2;margin:0 0 18px;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--brand),var(--brand2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:19px;color:var(--sub);margin:0 0 28px}
+.hero .shot{border-radius:14px;box-shadow:0 20px 50px rgba(40,50,90,.18);width:100%;display:block;border:1px solid var(--line)}
+.dl{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(90deg,var(--brand),var(--brand2));color:#fff;text-decoration:none;border-radius:12px;padding:14px 22px;font-size:17px;font-weight:600;box-shadow:0 8px 22px rgba(59,91,219,.3)}
+.btn small{font-weight:400;opacity:.85;font-size:13px}
+.btn2{display:inline-block;color:var(--brand);text-decoration:none;font-size:15px;padding:8px 4px}
+.meta{color:var(--sub);font-size:14px;margin-top:12px}
+section{padding:48px 0}
+h2{font-size:30px;margin:0 0 8px;letter-spacing:-.3px}
+.sub{color:var(--sub);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--sub);font-size:15px}
+.ic{font-size:26px;margin-bottom:8px}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.shots figure{margin:0}
+.shots img{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.shots figcaption{color:var(--sub);font-size:14px;margin-top:8px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:#f1f3f9;font-weight:600}
+td a.f{font-weight:600;text-decoration:none}
+td code,.card code{background:#f1f3f9;border-radius:6px;padding:2px 6px;font-size:13px;word-break:break-all}
+tr.me td{background:#eef2ff}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--sub);margin:10px 0 0}
+footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid var(--line);margin-top:24px}
+[data-en]{}
+@media (max-width:860px){.hero{grid-template-columns:1fr;padding-top:24px}.hero h1{font-size:34px}.grid{grid-template-columns:1fr}.shots{grid-template-columns:1fr}nav a.l{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <img src="img/icon.png" alt="">
+    <b data-t="name">슬기 브라우저</b>
+    <span class="sp"></span>
+    <a class="l" href="#features" data-t="navFeatures">기능</a>
+    <a class="l" href="#download" data-t="navDownload">다운로드</a>
+    <a class="l" href="#faq" data-t="navFaq">자주 묻는 질문</a>
+    <button class="lang" id="lang" type="button">English</button>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <h1 data-t="h1">말로 시키면<br><em>AI 에이전트</em>가<br>웹 일을 대신합니다</h1>
+      <p class="lead" data-t="lead">평소처럼 웹을 쓰다가 옆 패널에 할 일을 적으세요. 슬기 에이전트가 페이지를 읽고, 클릭하고, 입력해서 끝내 드립니다. 결제·전송·삭제처럼 되돌리기 어려운 일은 언제나 먼저 묻습니다.</p>
+      <div class="dl">
+        <a class="btn" id="main-dl" href="https://github.com/MC-kakadu/sg-browser-releases/releases/latest"><span id="main-label">다운로드</span> <small id="main-os"></small></a>
+        <a class="btn2" href="#download" data-t="otherOs">다른 운영체제 →</a>
+      </div>
+      <div class="meta"><span data-t="free">무료</span> · <span id="ver"></span> <span data-t="platforms">Windows · macOS · Linux</span></div>
+    </div>
+    <img class="shot" id="hero-shot" src="img/ko/01-agent-compare.png" alt="">
+  </div>
+</div>
+
+<section id="features">
+  <div class="wrap">
+    <h2 data-t="fTitle">할 수 있는 일</h2>
+    <p class="sub" data-t="fSub">AI는 내가 연결한 계정으로 돌아갑니다. 슬기 브라우저는 따로 서버를 두지 않아 대화와 기록은 내 컴퓨터에만 남습니다.</p>
+    <div class="grid">
+      <div class="card"><div class="ic">🧭</div><h3 data-t="f1">일을 통째로 맡기기</h3><p data-t="f1d">검색, 비교·요약, 양식 입력, 여러 탭을 오가는 일까지 말로 시킵니다.</p></div>
+      <div class="card"><div class="ic">🛡️</div><h3 data-t="f2">중요한 일은 먼저 확인</h3><p data-t="f2d">결제·전송·삭제 전에 허용할지 묻고, 비밀번호는 AI에게 절대 보여 주지 않습니다.</p></div>
+      <div class="card"><div class="ic">🪄</div><h3 data-t="f3">일하는 중에도 방향 바꾸기</h3><p data-t="f3d">뒤쪽 탭에서 일하는 동안 다른 탭을 쓰고, 중간에 지시를 더하거나 직접 넘겨받습니다.</p></div>
+      <div class="card"><div class="ic">⏰</div><h3 data-t="f4">예약 자동화</h3><p data-t="f4d">매일 아침 뉴스 요약처럼 같은 일을 정해진 시간에 스스로 합니다.</p></div>
+      <div class="card"><div class="ic">🧠</div><h3 data-t="f5">기억</h3><p data-t="f5d">자주 가는 사이트의 순서, 사람·회사 정보, 내 규칙을 기억해 다음 작업에 씁니다.</p></div>
+      <div class="card"><div class="ic">📱</div><h3 data-t="f6">텔레그램으로 지시·승인</h3><p data-t="f6d">휴대폰에서 할 일을 보내고, 확인 요청을 버튼으로 승인합니다.</p></div>
+      <div class="card"><div class="ic">🔌</div><h3 data-t="f7">구독으로 쓰기</h3><p data-t="f7d">Claude 구독(Claude Code)이나 ChatGPT 구독으로 API 요금 없이 쓸 수 있고, API 키나 Ollama도 됩니다.</p></div>
+      <div class="card"><div class="ic">🧩</div><h3 data-t="f8">크롬 확장과 가져오기</h3><p data-t="f8d">크롬 웹 스토어 확장을 설치하고, 크롬의 북마크·방문 기록·열린 탭을 가져옵니다.</p></div>
+      <div class="card"><div class="ic">🤝</div><h3 data-t="f9">Claude·Cursor·Codex와 연결</h3><p data-t="f9d">MCP로 다른 AI 도구가 이 브라우저를 직접 다루게 할 수 있습니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 data-t="sTitle">화면 둘러보기</h2>
+    <p class="sub" data-t="sSub">화면은 PC 언어를 따라 한국어 또는 영어로 보입니다.</p>
+    <div class="shots">
+      <figure><img data-shot="01-agent-compare.png" alt=""><figcaption data-t="c1">페이지의 상품을 비교하고 추천합니다</figcaption></figure>
+      <figure><img data-shot="02-confirm-before-pay.png" alt=""><figcaption data-t="c2">결제 전에는 허용할지 먼저 묻습니다</figcaption></figure>
+      <figure><img data-shot="03-settings.png" alt=""><figcaption data-t="c3">AI 연결 방식을 고릅니다</figcaption></figure>
+      <figure><img data-shot="04-newtab-groups.png" alt=""><figcaption data-t="c4">새 탭, 에이전트 패널, 탭 그룹</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap">
+    <h2 data-t="dTitle">다운로드</h2>
+    <p class="sub"><span data-t="dSub">모든 설치 파일은 GitHub 릴리스에서 받습니다.</span> <a id="rel-link" href="https://github.com/MC-kakadu/sg-browser-releases/releases/latest" data-t="allFiles">릴리스 페이지</a></p>
+    <table>
+      <thead><tr><th data-t="thOs">운영체제</th><th data-t="thFile">설치 파일</th><th data-t="thHow">설치 방법</th></tr></thead>
+      <tbody>
+        <tr data-os="win"><td>Windows 10 · 11</td><td><a class="f" data-asset="win" href="#">.exe</a></td><td data-t="hWin">받은 파일을 실행합니다. "Windows의 PC 보호" 창이 뜨면 "추가 정보" → "실행"을 누릅니다.</td></tr>
+        <tr data-os="mac-arm"><td data-t="macArm">macOS (Apple 실리콘, M1 이후)</td><td><a class="f" data-asset="mac-arm" href="#">.dmg</a></td><td data-t="hMac">dmg를 열고 슬기 브라우저를 응용 프로그램 폴더로 끌어 놓습니다. 처음 열 때 막히면 아래 자주 묻는 질문을 보세요.</td></tr>
+        <tr data-os="mac-x64"><td data-t="macX64">macOS (인텔)</td><td><a class="f" data-asset="mac-x64" href="#">.dmg</a></td><td data-t="hMac2">위와 같습니다.</td></tr>
+        <tr data-os="deb"><td data-t="deb">Linux (우분투·데비안)</td><td><a class="f" data-asset="deb" href="#">.deb</a></td><td><code>sudo apt install ./SG-Browser-*-amd64.deb</code></td></tr>
+        <tr data-os="rpm"><td data-t="rpm">Linux (페도라·openSUSE 등)</td><td><a class="f" data-asset="rpm" href="#">.rpm</a></td><td><code>sudo dnf install ./SG-Browser-*-x86_64.rpm</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 data-t="qTitle">자주 묻는 질문</h2>
+    <details><summary data-t="q1">무료인가요?</summary><p data-t="a1">네, 브라우저는 무료입니다. AI는 내가 연결한 Claude·ChatGPT 구독이나 API 키를 씁니다. API 키 방식은 쓴 만큼 해당 회사에 요금이 나갑니다.</p></details>
+    <details><summary data-t="q2">설치할 때 경고가 떠요.</summary><p data-t="a2">아직 코드 서명 인증서가 없어 Windows와 macOS가 경고를 띄웁니다. Windows는 "추가 정보" → "실행"을 누르세요. 맥은 시스템 설정 → 개인정보 보호 및 보안에서 "그래도 열기"를 누르고, "손상되었습니다"가 나오면 터미널에서 <code>xattr -cr "/Applications/슬기 브라우저.app"</code>을 한 번 실행합니다.</p></details>
+    <details><summary data-t="q3">업데이트는 어떻게 하나요?</summary><p data-t="a3">새 버전이 나오면 브라우저가 알려 줍니다. Windows는 업데이트를 누르면 알아서 설치하고 다시 시작합니다. 맥과 리눅스는 새 설치 파일을 받는 페이지가 열립니다.</p></details>
+    <details><summary data-t="q4">내 정보는 어디로 가나요?</summary><p data-t="a4">슬기 브라우저는 따로 서버를 두지 않습니다. 대화·기록·기억은 내 컴퓨터에 저장되고, 페이지 내용은 내가 고른 AI 서비스로만 보내집니다. 비밀번호는 운영체제 보안 저장소에 암호화되어 AI에게 보이지 않습니다.</p></details>
+    <p><a href="https://github.com/MC-kakadu/sg-browser-releases/blob/main/PRIVACY.md" data-t="privacy">개인정보 처리방침</a></p>
+  </div>
+</section>
+
+<div class="wrap"><footer><span data-t="foot">© 2026 WeCree · 슬기 브라우저</span></footer></div>
+
+<script>
+(() => {
+  const REPO = 'MC-kakadu/sg-browser-releases'
+  const LATEST = `https://github.com/${REPO}/releases/latest`
+  const T = {
+    en: {
+      name: 'Seulgi Browser', navFeatures: 'Features', navDownload: 'Download', navFaq: 'FAQ',
+      h1: 'Just say it, and the<br><em>AI agent</em><br>does the web work',
+      lead: 'Browse as usual, then tell the side panel what you need. The Seulgi agent reads pages, clicks and types to get it done. Anything hard to undo, like paying, sending or deleting, it always asks you first.',
+      download: 'Download', otherOs: 'Other platforms →', free: 'Free', platforms: 'Windows · macOS · Linux',
+      fTitle: 'What it can do', fSub: 'The AI runs on the account you connect. Seulgi Browser has no servers of its own, so your chats and history stay on your computer.',
+      f1: 'Hand off whole tasks', f1d: 'Search, compare and summarize, fill in forms, work across tabs, all in plain words.',
+      f2: 'Asks before it matters', f2d: 'It asks before paying, sending or deleting, and never shows your passwords to the AI.',
+      f3: 'Steer while it works', f3d: 'Keep using other tabs while it works in the background, add instructions, or take over.',
+      f4: 'Scheduled automations', f4d: 'Repeat tasks on a schedule, like a morning news summary.',
+      f5: 'Memory', f5d: 'Remembers site procedures, people, companies and your rules for next time.',
+      f6: 'Instruct and approve from Telegram', f6d: 'Send tasks from your phone and approve confirmations with a button.',
+      f7: 'Use your subscription', f7d: 'Works with a Claude (Claude Code) or ChatGPT subscription without API charges, or with an API key or Ollama.',
+      f8: 'Chrome extensions and import', f8d: 'Install Chrome Web Store extensions and import Chrome bookmarks, history and open tabs.',
+      f9: 'Works with Claude, Cursor and Codex', f9d: 'Let other AI tools operate this browser through MCP.',
+      sTitle: 'Take a look', sSub: 'The app follows your PC language: Korean on Korean systems, English everywhere else.',
+      c1: 'Compares products on the page and recommends one', c2: 'Asks you to allow or deny before paying', c3: 'Choose how the agent connects to AI', c4: 'New tab, agent panel and tab groups',
+      dTitle: 'Download', dSub: 'All installers come from GitHub Releases.', allFiles: 'Release page',
+      thOs: 'System', thFile: 'Installer', thHow: 'How to install',
+      hWin: 'Run the file. If "Windows protected your PC" appears, click "More info" → "Run anyway".',
+      macArm: 'macOS (Apple silicon, M1 or later)', macX64: 'macOS (Intel)',
+      hMac: 'Open the dmg and drag Seulgi Browser to Applications. If it is blocked the first time, see the FAQ below.', hMac2: 'Same as above.',
+      deb: 'Linux (Ubuntu, Debian)', rpm: 'Linux (Fedora, openSUSE, etc.)',
+      qTitle: 'FAQ', q1: 'Is it free?', a1: 'Yes, the browser is free. The AI uses the Claude or ChatGPT subscription or API key you connect. With an API key, that company charges you for what you use.',
+      q2: 'I get a warning when installing.', a2: 'There is no code signing certificate yet, so Windows and macOS show a warning. On Windows, click "More info" → "Run anyway". On a Mac, click "Open Anyway" in System Settings → Privacy & Security. If it says the app is damaged, run <code>xattr -cr "/Applications/슬기 브라우저.app"</code> once in Terminal.',
+      q3: 'How do updates work?', a3: 'The browser tells you when a new version is out. On Windows, Update installs it and restarts. On Mac and Linux, it opens the page to download the new installer.',
+      q4: 'Where does my data go?', a4: 'Seulgi Browser runs no servers of its own. Chats, history and memories are stored on your computer, and page content is sent only to the AI service you choose. Passwords are encrypted in your OS secure storage and never shown to the AI.',
+      privacy: 'Privacy policy', foot: '© 2026 WeCree · Seulgi Browser',
+      osWin: 'for Windows', osMacArm: 'for Mac (Apple silicon)', osMacX64: 'for Mac (Intel)', osDeb: 'for Linux (.deb)', osRpm: 'for Linux (.rpm)', title: 'Seulgi Browser · The browser with an AI agent', version: 'Version'
+    },
+    ko: { download: '다운로드', osWin: 'Windows용', osMacArm: 'Mac용 (Apple 실리콘)', osMacX64: 'Mac용 (인텔)', osDeb: 'Linux용 (.deb)', osRpm: 'Linux용 (.rpm)', title: '슬기 브라우저 · AI 에이전트 브라우저', version: '버전' }
+  }
+  // 한국어 원문은 HTML에 있으니 처음 값을 보관한다.
+  document.querySelectorAll('[data-t]').forEach((e) => (T.ko[e.dataset.t] = e.innerHTML))
+
+  const saved = localStorage.getItem('sg-lang')
+  let lang = saved || (/^ko\b/i.test(navigator.language || '') ? 'ko' : 'en')
+  let assets = {}, version = ''
+
+  // 방문자 운영체제
+  const ua = navigator.userAgent
+  let os = /Windows/i.test(ua) ? 'win' : /Mac OS X|Macintosh/i.test(ua) ? 'mac-arm' : /Fedora|Red Hat|SUSE|CentOS/i.test(ua) ? 'rpm' : /Linux|X11/i.test(ua) && !/Android/i.test(ua) ? 'deb' : ''
+  if (navigator.userAgentData && navigator.userAgentData.getHighEntropyValues && os === 'mac-arm') {
+    navigator.userAgentData.getHighEntropyValues(['architecture']).then((v) => { if (v.architecture === 'x86') { os = 'mac-x64'; render() } }).catch(() => {})
+  }
+  const OS_LABEL = { win: 'osWin', 'mac-arm': 'osMacArm', 'mac-x64': 'osMacX64', deb: 'osDeb', rpm: 'osRpm' }
+
+  function render() {
+    const t = T[lang]
+    document.documentElement.lang = lang
+    document.title = t.title
+    document.querySelectorAll('[data-t]').forEach((e) => { const v = t[e.dataset.t]; if (v !== undefined) e.innerHTML = v })
+    document.getElementById('lang').textContent = lang === 'ko' ? 'English' : '한국어'
+    document.getElementById('hero-shot').src = `img/${lang}/01-agent-compare.png`
+    document.querySelectorAll('[data-shot]').forEach((i) => (i.src = `img/${lang}/${i.dataset.shot}`))
+    document.getElementById('main-label').textContent = t.download
+    document.getElementById('main-os').textContent = os ? t[OS_LABEL[os]] : ''
+    document.getElementById('main-dl').href = (os && assets[os]) || (os ? LATEST : '#download')
+    document.getElementById('ver').textContent = version ? `${t.version} ${version} ·` : ''
+    document.querySelectorAll('[data-asset]').forEach((a) => {
+      const u = assets[a.dataset.asset]
+      a.href = u || LATEST
+      a.textContent = u ? decodeURIComponent(u.split('/').pop()) : a.textContent
+    })
+    document.querySelectorAll('tr[data-os]').forEach((r) => r.classList.toggle('me', r.dataset.os === os))
+  }
+
+  document.getElementById('lang').onclick = () => { lang = lang === 'ko' ? 'en' : 'ko'; localStorage.setItem('sg-lang', lang); render() }
+
+  // 최신 릴리스의 파일 주소를 읽는다. 못 읽으면 릴리스 페이지로 보낸다.
+  fetch(`https://api.github.com/repos/${REPO}/releases/latest`, { headers: { accept: 'application/vnd.github+json' } })
+    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+    .then((j) => {
+      version = (j.tag_name || '').replace(/^v/, '')
+      const find = (re) => (j.assets.find((a) => re.test(a.name)) || {}).browser_download_url
+      assets = { win: find(/Setup-.*\.exe$/), 'mac-arm': find(/-arm64\.dmg$/), 'mac-x64': find(/-x64\.dmg$/), deb: find(/\.deb$/), rpm: find(/\.rpm$/) }
+      render()
+    })
+    .catch(() => render())
+  render()
+})()
+</script>
+</body>
+</html>
