@@ -1,6 +1,8 @@
-# SG브라우저 설치 파일
+# 슬기 브라우저 설치 파일
 
-AI 에이전트가 들어 있는 브라우저 **SG브라우저**의 설치 파일을 받는 곳입니다. 소스 코드는 여기 없습니다.
+AI 에이전트가 들어 있는 브라우저 **슬기 브라우저**(Seulgi Browser)의 설치 파일을 받는 곳입니다. 소스 코드는 여기 없습니다.
+
+소개와 다운로드: **https://mc-kakadu.github.io/sg-browser-releases/**
 
 **[최신 버전 내려받기](https://github.com/MC-kakadu/sg-browser-releases/releases/latest)**: 페이지 아래 Assets에서 내 컴퓨터에 맞는 파일을 받습니다.
 
