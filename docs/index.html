@@ -52,6 +52,7 @@ th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);font
 tr:last-child td{border-bottom:0}
 th{background:#f1f3f9;font-weight:600}
 td a.f{font-weight:600;text-decoration:none}
+td a.f.small{font-weight:400;font-size:13px;color:var(--muted,#667)}
 td code,.card code{background:#f1f3f9;border-radius:6px;padding:2px 6px;font-size:13px;word-break:break-all}
 tr.me td{background:#eef2ff}
 details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
@@ -124,11 +125,11 @@ footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid 
 <section id="download">
   <div class="wrap">
     <h2 data-t="dTitle">다운로드</h2>
-    <p class="sub"><span data-t="dSub">모든 설치 파일은 GitHub 릴리스에서 받습니다.</span> <a id="rel-link" href="https://github.com/MC-kakadu/sg-browser-releases/releases/latest" data-t="allFiles">릴리스 페이지</a></p>
+    <p class="sub"><span data-t="dSub">Windows는 Microsoft Store에서, macOS·Linux는 GitHub 릴리스에서 받습니다.</span> <a id="rel-link" href="https://github.com/MC-kakadu/sg-browser-releases/releases/latest" data-t="allFiles">릴리스 페이지</a></p>
     <table>
       <thead><tr><th data-t="thOs">운영체제</th><th data-t="thFile">설치 파일</th><th data-t="thHow">설치 방법</th></tr></thead>
       <tbody>
-        <tr data-os="win"><td>Windows 10 · 11</td><td><a class="f" data-asset="win" href="#">.exe</a></td><td data-t="hWin">받은 파일을 실행합니다. "Windows의 PC 보호" 창이 뜨면 "추가 정보" → "실행"을 누릅니다.</td></tr>
+        <tr data-os="win"><td>Windows 10 · 11</td><td><a class="f store" href="https://apps.microsoft.com/detail/9NS69NSQ51R9" data-t="storeLink">Microsoft Store</a><br><a class="f small" data-asset="win" href="#">.exe</a></td><td data-t="hWin">Microsoft Store에서 설치합니다. Microsoft가 서명한 앱이라 경고 없이 설치되고, 업데이트도 Store가 알아서 합니다. 설치 파일(.exe)을 직접 받으면 "Windows의 PC 보호" 창에서 "추가 정보" → "실행"을 눌러야 합니다.</td></tr>
         <tr data-os="mac-arm"><td data-t="macArm">macOS (Apple 실리콘, M1 이후)</td><td><a class="f" data-asset="mac-arm" href="#">.dmg</a></td><td data-t="hMac">dmg를 열고 슬기 브라우저를 응용 프로그램 폴더로 끌어 놓습니다. 처음 열 때 막히면 아래 자주 묻는 질문을 보세요.</td></tr>
         <tr data-os="mac-x64"><td data-t="macX64">macOS (인텔)</td><td><a class="f" data-asset="mac-x64" href="#">.dmg</a></td><td data-t="hMac2">위와 같습니다.</td></tr>
         <tr data-os="deb"><td data-t="deb">Linux (우분투·데비안)</td><td><a class="f" data-asset="deb" href="#">.deb</a></td><td><code>sudo apt install ./SG-Browser-*-amd64.deb</code></td></tr>
@@ -142,8 +143,8 @@ footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid 
   <div class="wrap">
     <h2 data-t="qTitle">자주 묻는 질문</h2>
     <details><summary data-t="q1">무료인가요?</summary><p data-t="a1">네, 브라우저는 무료입니다. AI는 내가 연결한 Claude·ChatGPT 구독이나 API 키를 씁니다. API 키 방식은 쓴 만큼 해당 회사에 요금이 나갑니다.</p></details>
-    <details><summary data-t="q2">설치할 때 경고가 떠요.</summary><p data-t="a2">아직 코드 서명 인증서가 없어 Windows와 macOS가 경고를 띄웁니다. Windows는 "추가 정보" → "실행"을 누르세요. 맥은 시스템 설정 → 개인정보 보호 및 보안에서 "그래도 열기"를 누르고, "손상되었습니다"가 나오면 터미널에서 <code>xattr -cr "/Applications/슬기 브라우저.app"</code>을 한 번 실행합니다.</p></details>
-    <details><summary data-t="q3">업데이트는 어떻게 하나요?</summary><p data-t="a3">새 버전이 나오면 브라우저가 알려 줍니다. Windows는 업데이트를 누르면 알아서 설치하고 다시 시작합니다. 맥과 리눅스는 새 설치 파일을 받는 페이지가 열립니다.</p></details>
+    <details><summary data-t="q2">설치할 때 경고가 떠요.</summary><p data-t="a2">Windows는 Microsoft Store에서 설치하면 경고가 뜨지 않습니다. 직접 받는 설치 파일은 아직 코드 서명 인증서가 없어 Windows와 macOS가 경고를 띄웁니다. Windows 설치 파일(.exe)은 "추가 정보" → "실행"을 누르세요. 맥은 시스템 설정 → 개인정보 보호 및 보안에서 "그래도 열기"를 누르고, "손상되었습니다"가 나오면 터미널에서 <code>xattr -cr "/Applications/슬기 브라우저.app"</code>을 한 번 실행합니다.</p></details>
+    <details><summary data-t="q3">업데이트는 어떻게 하나요?</summary><p data-t="a3">Microsoft Store판은 Store가 알아서 업데이트합니다. 그 밖에는 새 버전이 나오면 브라우저가 알려 줍니다. Windows 설치 파일(.exe)로 설치했다면 업데이트를 누르면 알아서 설치하고 다시 시작합니다. 맥과 리눅스는 새 설치 파일을 받는 페이지가 열립니다.</p></details>
     <details><summary data-t="q4">내 정보는 어디로 가나요?</summary><p data-t="a4">슬기 브라우저는 따로 서버를 두지 않습니다. 대화·기록·기억은 내 컴퓨터에 저장되고, 페이지 내용은 내가 고른 AI 서비스로만 보내집니다. 비밀번호는 운영체제 보안 저장소에 암호화되어 AI에게 보이지 않습니다.</p></details>
     <p><a href="https://github.com/MC-kakadu/sg-browser-releases/blob/main/PRIVACY.md" data-t="privacy">개인정보 처리방침</a></p>
   </div>
@@ -155,6 +156,8 @@ footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid 
 (() => {
   const REPO = 'MC-kakadu/sg-browser-releases'
   const LATEST = `https://github.com/${REPO}/releases/latest`
+  // Windows는 Microsoft가 서명한 Store판을 권한다(직접 받는 exe는 서명이 없어 경고가 뜸).
+  const STORE = 'https://apps.microsoft.com/detail/9NS69NSQ51R9'
   const T = {
     en: {
       name: 'Seulgi Browser', navFeatures: 'Features', navDownload: 'Download', navFaq: 'FAQ',
@@ -173,20 +176,20 @@ footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid 
       f9: 'Works with Claude, Cursor and Codex', f9d: 'Let other AI tools operate this browser through MCP.',
       sTitle: 'Take a look', sSub: 'The app follows your PC language: Korean on Korean systems, English everywhere else.',
       c1: 'Compares products on the page and recommends one', c2: 'Asks you to allow or deny before paying', c3: 'Choose how the agent connects to AI', c4: 'New tab, agent panel and tab groups',
-      dTitle: 'Download', dSub: 'All installers come from GitHub Releases.', allFiles: 'Release page',
+      dTitle: 'Download', dSub: 'Get it from the Microsoft Store on Windows, and from GitHub Releases on macOS and Linux.', allFiles: 'Release page',
       thOs: 'System', thFile: 'Installer', thHow: 'How to install',
-      hWin: 'Run the file. If "Windows protected your PC" appears, click "More info" → "Run anyway".',
+      hWin: 'Install it from the Microsoft Store. It is signed by Microsoft, so there is no warning, and the Store keeps it up to date. If you download the installer (.exe) instead, click "More info" → "Run anyway" when "Windows protected your PC" appears.', storeLink: 'Microsoft Store',
       macArm: 'macOS (Apple silicon, M1 or later)', macX64: 'macOS (Intel)',
       hMac: 'Open the dmg and drag Seulgi Browser to Applications. If it is blocked the first time, see the FAQ below.', hMac2: 'Same as above.',
       deb: 'Linux (Ubuntu, Debian)', rpm: 'Linux (Fedora, openSUSE, etc.)',
       qTitle: 'FAQ', q1: 'Is it free?', a1: 'Yes, the browser is free. The AI uses the Claude or ChatGPT subscription or API key you connect. With an API key, that company charges you for what you use.',
-      q2: 'I get a warning when installing.', a2: 'There is no code signing certificate yet, so Windows and macOS show a warning. On Windows, click "More info" → "Run anyway". On a Mac, click "Open Anyway" in System Settings → Privacy & Security. If it says the app is damaged, run <code>xattr -cr "/Applications/슬기 브라우저.app"</code> once in Terminal.',
-      q3: 'How do updates work?', a3: 'The browser tells you when a new version is out. On Windows, Update installs it and restarts. On Mac and Linux, it opens the page to download the new installer.',
+      q2: 'I get a warning when installing.', a2: 'On Windows, install from the Microsoft Store to avoid the warning. The downloadable installers have no code signing certificate yet, so Windows and macOS show a warning. For the Windows .exe, click "More info" → "Run anyway". On a Mac, click "Open Anyway" in System Settings → Privacy & Security. If it says the app is damaged, run <code>xattr -cr "/Applications/슬기 브라우저.app"</code> once in Terminal.',
+      q3: 'How do updates work?', a3: 'The Microsoft Store version is updated by the Store. Otherwise the browser tells you when a new version is out. With the Windows .exe, Update installs it and restarts. On Mac and Linux, it opens the page to download the new installer.',
       q4: 'Where does my data go?', a4: 'Seulgi Browser runs no servers of its own. Chats, history and memories are stored on your computer, and page content is sent only to the AI service you choose. Passwords are encrypted in your OS secure storage and never shown to the AI.',
       privacy: 'Privacy policy', foot: '© 2026 WeCree · Seulgi Browser',
-      osWin: 'for Windows', osMacArm: 'for Mac (Apple silicon)', osMacX64: 'for Mac (Intel)', osDeb: 'for Linux (.deb)', osRpm: 'for Linux (.rpm)', title: 'Seulgi Browser · The browser with an AI agent', version: 'Version'
+      osWin: 'from Microsoft Store', osMacArm: 'for Mac (Apple silicon)', osMacX64: 'for Mac (Intel)', osDeb: 'for Linux (.deb)', osRpm: 'for Linux (.rpm)', title: 'Seulgi Browser · The browser with an AI agent', version: 'Version'
     },
-    ko: { download: '다운로드', osWin: 'Windows용', osMacArm: 'Mac용 (Apple 실리콘)', osMacX64: 'Mac용 (인텔)', osDeb: 'Linux용 (.deb)', osRpm: 'Linux용 (.rpm)', title: '슬기 브라우저 · AI 에이전트 브라우저', version: '버전' }
+    ko: { download: '다운로드', osWin: 'Microsoft Store에서', osMacArm: 'Mac용 (Apple 실리콘)', osMacX64: 'Mac용 (인텔)', osDeb: 'Linux용 (.deb)', osRpm: 'Linux용 (.rpm)', title: '슬기 브라우저 · AI 에이전트 브라우저', version: '버전' }
   }
   // 한국어 원문은 HTML에 있으니 처음 값을 보관한다.
   document.querySelectorAll('[data-t]').forEach((e) => (T.ko[e.dataset.t] = e.innerHTML))
@@ -213,7 +216,7 @@ footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid 
     document.querySelectorAll('[data-shot]').forEach((i) => (i.src = `img/${lang}/${i.dataset.shot}`))
     document.getElementById('main-label').textContent = t.download
     document.getElementById('main-os').textContent = os ? t[OS_LABEL[os]] : ''
-    document.getElementById('main-dl').href = (os && assets[os]) || (os ? LATEST : '#download')
+    document.getElementById('main-dl').href = os === 'win' ? STORE : (os && assets[os]) || (os ? LATEST : '#download')
     document.getElementById('ver').textContent = version ? `${t.version} ${version} ·` : ''
     document.querySelectorAll('[data-asset]').forEach((a) => {
       const u = assets[a.dataset.asset]
