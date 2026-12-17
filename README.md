@@ -8,7 +8,7 @@ AI 에이전트가 들어 있는 브라우저 **슬기 브라우저**(Seulgi Bro
 
 | OS | 파일 | 설치 |
 | --- | --- | --- |
-| Windows | `SG-Browser-Setup-<버전>.exe` | 실행 후 안내대로 설치. "Windows의 PC 보호" 창이 뜨면 "추가 정보" → "실행" |
+| Windows | [Microsoft Store](https://apps.microsoft.com/detail/9NS69NSQ51R9) | Windows판은 Microsoft Store에서만 받습니다. Microsoft가 서명한 앱이라 경고 없이 설치되고 Store가 업데이트합니다. |
 | macOS (Apple 실리콘, M1 이후) | `SG-Browser-<버전>-arm64.dmg` | dmg를 열고 SG Browser를 응용 프로그램 폴더로 끌어 놓기 |
 | macOS (인텔) | `SG-Browser-<버전>-x64.dmg` | 위와 같음 |
 | Linux (우분투·데비안) | `SG-Browser-<버전>-amd64.deb` | `sudo apt install ./SG-Browser-<버전>-amd64.deb` |
