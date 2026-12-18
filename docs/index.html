@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>슬기 브라우저 · Seulgi Browser</title>
-<meta name="description" content="AI 에이전트가 웹 일을 대신하는 무료 데스크톱 브라우저. A free desktop browser with a built-in AI agent.">
+<meta name="description" content="AI 에이전트가 웹 일을 대신하는 무료 데스크톱 브라우저. 심층 조사부터 워드·엑셀·파워포인트·한글 문서 작성까지. A free desktop browser with a built-in AI agent that researches the web and writes the documents for you.">
 <link rel="icon" href="img/favicon.png">
 <meta property="og:title" content="슬기 브라우저 · Seulgi Browser">
 <meta property="og:description" content="AI 에이전트가 웹 일을 대신하는 브라우저 · The browser with an AI agent">
@@ -60,6 +60,20 @@ summary{cursor:pointer;font-weight:600}
 details p{color:var(--sub);margin:10px 0 0}
 footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid var(--line);margin-top:24px}
 [data-en]{}
+.badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #d5dcf5;border-radius:999px;padding:5px 14px 5px 6px;font-size:14px;color:var(--ink);text-decoration:none;margin-bottom:18px;box-shadow:0 2px 10px rgba(59,91,219,.08)}
+.badge b{background:linear-gradient(90deg,var(--brand),var(--brand2));color:#fff;border-radius:999px;padding:2px 10px;font-size:12px;letter-spacing:.3px}
+.new{background:linear-gradient(180deg,#eef1fd 0%,var(--bg) 100%);border-top:1px solid var(--line)}
+.eyebrow{display:inline-block;color:var(--brand);font-weight:700;font-size:14px;letter-spacing:.5px;margin-bottom:6px}
+.hl{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:18px}
+.hl .card{padding:26px;border-top:4px solid var(--brand);box-shadow:0 10px 30px rgba(40,50,90,.06)}
+.hl .card:nth-child(2){border-top-color:#5a50e0}
+.hl .card:nth-child(3){border-top-color:var(--brand2)}
+.hl .card h3{font-size:20px}
+.hl .card p{font-size:15.5px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.mini div{background:rgba(255,255,255,.7);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:14.5px;color:var(--sub)}
+.mini b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:2px}
+@media (max-width:860px){.hl,.mini{grid-template-columns:1fr}}
 @media (max-width:860px){.hero{grid-template-columns:1fr;padding-top:24px}.hero h1{font-size:34px}.grid{grid-template-columns:1fr}.shots{grid-template-columns:1fr}nav a.l{display:none}}
 </style>
 </head>
@@ -69,6 +83,7 @@ footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid 
     <img src="img/icon.png" alt="">
     <b data-t="name">슬기 브라우저</b>
     <span class="sp"></span>
+    <a class="l" href="#new" data-t="navNew">0.9.7 새 기능</a>
     <a class="l" href="#features" data-t="navFeatures">기능</a>
     <a class="l" href="#download" data-t="navDownload">다운로드</a>
     <a class="l" href="#faq" data-t="navFaq">자주 묻는 질문</a>
@@ -79,8 +94,9 @@ footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid 
 
   <div class="hero">
     <div>
+      <a class="badge" href="#new"><b>NEW</b><span data-t="badge">0.9.7 · 심층 조사부터 한글 문서까지 →</span></a>
       <h1 data-t="h1">말로 시키면<br><em>AI 에이전트</em>가<br>웹 일을 대신합니다</h1>
-      <p class="lead" data-t="lead">평소처럼 웹을 쓰다가 옆 패널에 할 일을 적으세요. 슬기 에이전트가 페이지를 읽고, 클릭하고, 입력해서 끝내 드립니다. 결제·전송·삭제처럼 되돌리기 어려운 일은 언제나 먼저 묻습니다.</p>
+      <p class="lead" data-t="lead">평소처럼 웹을 쓰다가 옆 패널에 할 일을 적으세요. 슬기 에이전트가 페이지를 읽고, 클릭하고, 입력해서 끝내 드립니다. 여러 사이트를 조사해 보고서 파일로 만드는 일까지 맡기세요. 결제·전송·삭제처럼 되돌리기 어려운 일은 언제나 먼저 묻습니다.</p>
       <div class="dl">
         <a class="btn" id="main-dl" href="https://github.com/MC-kakadu/sg-browser-releases/releases/latest"><span id="main-label">다운로드</span> <small id="main-os"></small></a>
         <a class="btn2" href="#download" data-t="otherOs">다른 운영체제 →</a>
@@ -91,11 +107,35 @@ footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid 
   </div>
 </div>
 
+<section id="new" class="new">
+  <div class="wrap">
+    <span class="eyebrow" data-t="nEyebrow">0.9.7 새 기능</span>
+    <h2 data-t="nTitle">조사부터 보고서 파일까지, 말 한마디로</h2>
+    <p class="sub" data-t="nSub">"이 주제 조사해서 보고서로 만들어 줘." 슬기가 찾고, 읽고, 정리해서 바로 열어 볼 수 있는 파일로 건넵니다. 그동안 나는 옆 화면에서 하던 일을 계속하면 됩니다.</p>
+    <div class="hl">
+      <div class="card"><div class="ic">🔎</div><h3 data-t="n1">심층 조사</h3><p data-t="n1d">검색 결과 몇 줄로 끝내지 않습니다. 여러 페이지를 직접 찾아 읽고, 출처를 달아 정리합니다. 비교표는 표 그대로 보여 줘서 한눈에 들어옵니다.</p></div>
+      <div class="card"><div class="ic">📄</div><h3 data-t="n2">문서 파일로 바로</h3><p data-t="n2d">조사한 내용을 워드(docx), 엑셀(xlsx), 파워포인트(pptx), 그리고 <b>한글(hwpx)</b> 파일로 만들어 줍니다. 복사해 붙이고 서식 맞추던 시간이 사라집니다.</p></div>
+      <div class="card"><div class="ic">🪟</div><h3 data-t="n3">분할 화면</h3><p data-t="n3d">탭을 오른쪽 클릭해 최대 3개까지 나란히 띄우세요. 에이전트가 일하는 탭을 옆에 두고 지켜보면서, 내 일은 멈추지 않습니다.</p></div>
+    </div>
+    <div class="mini">
+      <div><b data-t="m1">🛡️ 광고 차단 내장</b><span data-t="m1d">광고와 추적 스크립트를 처음부터 막아 페이지가 깔끔합니다. 툴바 방패 버튼으로 사이트마다 끄고 켭니다.</span></div>
+      <div><b data-t="m2">📑 세로 탭</b><span data-t="m2d">탭이 많아도 제목이 잘리지 않게 화면 왼쪽에 세로로 놓습니다.</span></div>
+      <div><b data-t="m3">🗂️ 내 파일 정리</b><span data-t="m3d">허용한 폴더 안에서 폴더 만들기, 파일 옮기기, 휴지통 보내기. 지우기 전에는 꼭 묻습니다.</span></div>
+      <div><b data-t="m4">🗃️ 더 똑똑한 작업 관리</b><span data-t="m4d">작업 탭을 실시간 미리보기로 보고, 자주 쓰는 작업은 고정합니다. 끝난 작업의 탭은 알아서 정리됩니다.</span></div>
+      <div><b data-t="m5">🖱️ 탭에서 바로 넘기기</b><span data-t="m5d">탭을 오른쪽 클릭해 "채팅에 추가"하거나 다른 작업으로 옮깁니다.</span></div>
+      <div><b data-t="m6">🎚️ 에이전트 패널</b><span data-t="m6d">추론 수준을 고르고 대화가 쓰는 양을 봅니다. 에이전트가 한 일은 접어 두었다가 필요할 때 펼칩니다.</span></div>
+    </div>
+  </div>
+</section>
+
 <section id="features">
   <div class="wrap">
     <h2 data-t="fTitle">할 수 있는 일</h2>
     <p class="sub" data-t="fSub">AI는 내가 연결한 계정으로 돌아갑니다. 슬기 브라우저는 따로 서버를 두지 않아 대화와 기록은 내 컴퓨터에만 남습니다.</p>
     <div class="grid">
+      <div class="card"><div class="ic">📊</div><h3 data-t="f10">조사하고 문서로 만들기</h3><p data-t="f10d">여러 사이트를 찾아 읽고 출처와 함께 정리한 뒤, 워드·엑셀·파워포인트·한글 파일로 건넵니다.</p></div>
+      <div class="card"><div class="ic">🗂️</div><h3 data-t="f11">여러 일을 한꺼번에</h3><p data-t="f11d">대화 하나가 작업 하나가 됩니다. 여러 일을 동시에 맡기고, 확인이 필요한 일은 작업 목록에서 바로 승인합니다.</p></div>
+      <div class="card"><div class="ic">✨</div><h3 data-t="f12">쾌적한 기본 브라우저</h3><p data-t="f12d">광고·추적 차단, 분할 화면, 세로 탭, 어두운 테마까지 처음부터 들어 있습니다.</p></div>
       <div class="card"><div class="ic">🧭</div><h3 data-t="f1">일을 통째로 맡기기</h3><p data-t="f1d">검색, 비교·요약, 양식 입력, 여러 탭을 오가는 일까지 말로 시킵니다.</p></div>
       <div class="card"><div class="ic">🛡️</div><h3 data-t="f2">중요한 일은 먼저 확인</h3><p data-t="f2d">결제·전송·삭제 전에 허용할지 묻고, 비밀번호는 AI에게 절대 보여 주지 않습니다.</p></div>
       <div class="card"><div class="ic">🪄</div><h3 data-t="f3">일하는 중에도 방향 바꾸기</h3><p data-t="f3d">뒤쪽 탭에서 일하는 동안 다른 탭을 쓰고, 중간에 지시를 더하거나 직접 넘겨받습니다.</p></div>
@@ -162,9 +202,24 @@ footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid 
   const STORE = 'https://apps.microsoft.com/detail/9NS69NSQ51R9'
   const T = {
     en: {
-      name: 'Seulgi Browser', navFeatures: 'Features', navDownload: 'Download', navFaq: 'FAQ',
+      name: 'Seulgi Browser', navNew: 'New in 0.9.7', navFeatures: 'Features', navDownload: 'Download', navFaq: 'FAQ',
       h1: 'Just say it, and the<br><em>AI agent</em><br>does the web work',
-      lead: 'Browse as usual, then tell the side panel what you need. The Seulgi agent reads pages, clicks and types to get it done. Anything hard to undo, like paying, sending or deleting, it always asks you first.',
+      lead: 'Browse as usual, then tell the side panel what you need. The Seulgi agent reads pages, clicks and types to get it done, and can even research several sites and hand you a finished report file. Anything hard to undo, like paying, sending or deleting, it always asks you first.',
+      badge: '0.9.7 · From deep research to ready-made documents →',
+      nEyebrow: 'New in 0.9.7', nTitle: 'From research to a finished report, in one sentence',
+      nSub: '"Research this and turn it into a report." Seulgi searches, reads and organizes, then hands you a file you can open right away. Meanwhile, you keep working in the next pane.',
+      n1: 'Deep research', n1d: 'It goes past a few search snippets. It finds and reads several pages itself and sums them up with sources. Comparison tables show up as real tables.',
+      n2: 'Straight to a document', n2d: 'Turn the findings into Word (docx), Excel (xlsx), PowerPoint (pptx) or Hangul (hwpx) files. No more copying, pasting and fixing formatting.',
+      n3: 'Split view', n3d: 'Right-click a tab to show up to 3 tabs side by side. Keep the agent\'s tab in view while you carry on with your own work.',
+      m1: '🛡️ Built-in ad blocker', m1d: 'Ads and trackers are blocked from the start for cleaner pages. Turn it off per site with the shield button.',
+      m2: '📑 Vertical tabs', m2d: 'Move tabs to a column on the left so titles stay readable, even with many tabs open.',
+      m3: '🗂️ Tidy your files', m3d: 'Create folders, move files and send files to the Recycle Bin in folders you allow. It always asks before removing anything.',
+      m4: '🗃️ Smarter task management', m4d: 'See live previews of task tabs and pin the tasks you use often. Tabs of finished tasks are tidied up for you.',
+      m5: '🖱️ Hand off from any tab', m5d: 'Right-click a tab to add it to the chat or move it to another task.',
+      m6: '🎚️ Agent panel', m6d: 'Choose the reasoning level and see how much context a chat uses. The agent\'s steps stay folded until you open them.',
+      f10: 'Research and write documents', f10d: 'Reads several sites, sums them up with sources, and hands you Word, Excel, PowerPoint or Hangul files.',
+      f11: 'Many tasks at once', f11d: 'Every chat is a task. Run several at once and approve what needs you right from the task list.',
+      f12: 'A pleasant everyday browser', f12d: 'Ad and tracker blocking, split view, vertical tabs and a dark theme, all built in.',
       download: 'Download', otherOs: 'Other platforms →', free: 'Free', platforms: 'Windows · macOS · Linux',
       fTitle: 'What it can do', fSub: 'The AI runs on the account you connect. Seulgi Browser has no servers of its own, so your chats and history stay on your computer.',
       f1: 'Hand off whole tasks', f1d: 'Search, compare and summarize, fill in forms, work across tabs, all in plain words.',
