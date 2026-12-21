@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>슬기 브라우저 · Seulgi Browser</title>
-<meta name="description" content="AI 에이전트가 웹 일을 대신하는 무료 데스크톱 브라우저. 심층 조사부터 워드·엑셀·파워포인트·한글 문서 작성까지. A free desktop browser with a built-in AI agent that researches the web and writes the documents for you.">
+<meta name="description" content="AI 에이전트가 웹 일을 대신하는 무료 데스크톱 브라우저. 심층 조사, 워드·엑셀·파워포인트·한글 문서 작성, 외부 도구 연결까지. A free desktop browser with a built-in AI agent that researches the web, writes documents and connects to your tools.">
 <link rel="icon" href="img/favicon.png">
 <meta property="og:title" content="슬기 브라우저 · Seulgi Browser">
 <meta property="og:description" content="AI 에이전트가 웹 일을 대신하는 브라우저 · The browser with an AI agent">
@@ -62,6 +62,7 @@ footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid 
 [data-en]{}
 .badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #d5dcf5;border-radius:999px;padding:5px 14px 5px 6px;font-size:14px;color:var(--ink);text-decoration:none;margin-bottom:18px;box-shadow:0 2px 10px rgba(59,91,219,.08)}
 .badge b{background:linear-gradient(90deg,var(--brand),var(--brand2));color:#fff;border-radius:999px;padding:2px 10px;font-size:12px;letter-spacing:.3px}
+.tag{display:inline-block;white-space:nowrap;vertical-align:middle;font-size:12px;font-weight:600;color:#b35c00;background:#fff4e5;border:1px solid #ffd8a8;border-radius:999px;padding:1px 8px;margin-left:4px}
 .new{background:linear-gradient(180deg,#eef1fd 0%,var(--bg) 100%);border-top:1px solid var(--line)}
 .eyebrow{display:inline-block;color:var(--brand);font-weight:700;font-size:14px;letter-spacing:.5px;margin-bottom:6px}
 .hl{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:18px}
@@ -83,7 +84,7 @@ footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid 
     <img src="img/icon.png" alt="">
     <b data-t="name">슬기 브라우저</b>
     <span class="sp"></span>
-    <a class="l" href="#new" data-t="navNew">0.9.7 새 기능</a>
+    <a class="l" href="#new" data-t="navNew">새 기능</a>
     <a class="l" href="#features" data-t="navFeatures">기능</a>
     <a class="l" href="#download" data-t="navDownload">다운로드</a>
     <a class="l" href="#faq" data-t="navFaq">자주 묻는 질문</a>
@@ -94,7 +95,7 @@ footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid 
 
   <div class="hero">
     <div>
-      <a class="badge" href="#new"><b>NEW</b><span data-t="badge">0.9.7 · 심층 조사부터 한글 문서까지 →</span></a>
+      <a class="badge" href="#new"><b>NEW</b><span data-t="badge">0.9.9 · 외부 도구 연결(MCP)과 새 탭 꾸미기 →</span></a>
       <h1 data-t="h1">말로 시키면<br><em>AI 에이전트</em>가<br>웹 일을 대신합니다</h1>
       <p class="lead" data-t="lead">평소처럼 웹을 쓰다가 옆 패널에 할 일을 적으세요. 슬기 에이전트가 페이지를 읽고, 클릭하고, 입력해서 끝내 드립니다. 여러 사이트를 조사해 보고서 파일로 만드는 일까지 맡기세요. 결제·전송·삭제처럼 되돌리기 어려운 일은 언제나 먼저 묻습니다.</p>
       <div class="dl">
@@ -109,21 +110,21 @@ footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid 
 
 <section id="new" class="new">
   <div class="wrap">
-    <span class="eyebrow" data-t="nEyebrow">0.9.7 새 기능</span>
-    <h2 data-t="nTitle">조사부터 보고서 파일까지, 말 한마디로</h2>
-    <p class="sub" data-t="nSub">"이 주제 조사해서 보고서로 만들어 줘." 슬기가 찾고, 읽고, 정리해서 바로 열어 볼 수 있는 파일로 건넵니다. 그동안 나는 옆 화면에서 하던 일을 계속하면 됩니다.</p>
+    <span class="eyebrow" data-t="nEyebrow">0.9.9 새 기능</span>
+    <h2 data-t="nTitle">내가 쓰는 도구까지, 에이전트가 함께 씁니다</h2>
+    <p class="sub" data-t="nSub">웹 페이지만 다루던 에이전트가 이제 외부 도구와 연결됩니다. 만든 문서는 채팅에서 바로 열고, 긴 작업도 끊기지 않고 이어 갑니다.</p>
     <div class="hl">
-      <div class="card"><div class="ic">🔎</div><h3 data-t="n1">심층 조사</h3><p data-t="n1d">검색 결과 몇 줄로 끝내지 않습니다. 여러 페이지를 직접 찾아 읽고, 출처를 달아 정리합니다. 비교표는 표 그대로 보여 줘서 한눈에 들어옵니다.</p></div>
-      <div class="card"><div class="ic">📄</div><h3 data-t="n2">문서 파일로 바로</h3><p data-t="n2d">조사한 내용을 워드(docx), 엑셀(xlsx), 파워포인트(pptx), 그리고 <b>한글(hwpx)</b> 파일로 만들어 줍니다. 복사해 붙이고 서식 맞추던 시간이 사라집니다.</p></div>
-      <div class="card"><div class="ic">🪟</div><h3 data-t="n3">분할 화면</h3><p data-t="n3d">탭을 오른쪽 클릭해 최대 3개까지 나란히 띄우세요. 에이전트가 일하는 탭을 옆에 두고 지켜보면서, 내 일은 멈추지 않습니다.</p></div>
+      <div class="card"><div class="ic">🔗</div><h3 data-t="n1">외부 도구 연결 (MCP)</h3><p data-t="n1d">설정에서 MCP 서버를 연결하면 에이전트가 그 도구도 함께 씁니다. 브라우저 안의 일과 브라우저 밖의 일을 한 번에 맡기세요.</p></div>
+      <div class="card"><div class="ic">💬</div><h3 data-t="n2">카카오톡·WhatsApp 연결 <span class="tag">실험 기능</span></h3><p data-t="n2d">미리 준비된 설정으로 바로 연결할 수 있습니다. 아직 실험 단계이고, 메신저 운영 정책에 따라 계정 이용이 제한될 수 있으니 이 점을 알고 사용해 주세요.</p></div>
+      <div class="card"><div class="ic">📄</div><h3 data-t="n3">만든 문서, 클릭 한 번에</h3><p data-t="n3d">에이전트가 만든 워드·엑셀·파워포인트·한글 문서가 채팅에 카드로 나타납니다. 누르면 바로 열리고, "폴더에서 보기"로 저장 위치도 엽니다.</p></div>
     </div>
     <div class="mini">
-      <div><b data-t="m1">🛡️ 광고 차단 내장</b><span data-t="m1d">광고와 추적 스크립트를 처음부터 막아 페이지가 깔끔합니다. 툴바 방패 버튼으로 사이트마다 끄고 켭니다.</span></div>
-      <div><b data-t="m2">📑 세로 탭</b><span data-t="m2d">탭이 많아도 제목이 잘리지 않게 화면 왼쪽에 세로로 놓습니다.</span></div>
-      <div><b data-t="m3">🗂️ 내 파일 정리</b><span data-t="m3d">허용한 폴더 안에서 폴더 만들기, 파일 옮기기, 휴지통 보내기. 지우기 전에는 꼭 묻습니다.</span></div>
-      <div><b data-t="m4">🗃️ 더 똑똑한 작업 관리</b><span data-t="m4d">작업 탭을 실시간 미리보기로 보고, 자주 쓰는 작업은 고정합니다. 끝난 작업의 탭은 알아서 정리됩니다.</span></div>
-      <div><b data-t="m5">🖱️ 탭에서 바로 넘기기</b><span data-t="m5d">탭을 오른쪽 클릭해 "채팅에 추가"하거나 다른 작업으로 옮깁니다.</span></div>
-      <div><b data-t="m6">🎚️ 에이전트 패널</b><span data-t="m6d">추론 수준을 고르고 대화가 쓰는 양을 봅니다. 에이전트가 한 일은 접어 두었다가 필요할 때 펼칩니다.</span></div>
+      <div><b data-t="m1">🖼️ 새 탭 꾸미기</b><span data-t="m1d">배경을 단색, 내 사진, 기본 제공 이미지로 바꾸고 바로가기를 직접 추가·수정합니다.</span></div>
+      <div><b data-t="m2">🧠 기억 자동 저장</b><span data-t="m2d">ChatGPT·API 키·Ollama 방식에서도 일을 마치면 다음에 쓸 만한 내용을 스스로 기억합니다.</span></div>
+      <div><b data-t="m3">♾️ 긴 대화도 끊김 없이</b><span data-t="m3d">대화가 길어지면 앞부분을 요약해 이어 가므로 긴 작업도 중간에 멈추지 않습니다.</span></div>
+      <div><b data-t="m4">🚪 외부 앱 링크 확인</b><span data-t="m4d">페이지가 Store, 메일, Zoom 같은 다른 앱을 열려고 하면 먼저 묻고, 위험한 링크는 막습니다.</span></div>
+      <div><b data-t="m5">🔖 북마크 가져오기 개선</b><span data-t="m5d">크롬 계정에 저장한 북마크, 다른 프로필의 북마크까지 가져옵니다. Chromium도 지원합니다.</span></div>
+      <div><b data-t="m6">👀 더 읽기 쉬운 화면</b><span data-t="m6d">글자 대비를 높이고, 화면 읽기 프로그램이 버튼과 탭을 읽을 수 있게 했습니다.</span></div>
     </div>
   </div>
 </section>
@@ -133,18 +134,18 @@ footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid 
     <h2 data-t="fTitle">할 수 있는 일</h2>
     <p class="sub" data-t="fSub">AI는 내가 연결한 계정으로 돌아갑니다. 슬기 브라우저는 따로 서버를 두지 않아 대화와 기록은 내 컴퓨터에만 남습니다.</p>
     <div class="grid">
-      <div class="card"><div class="ic">📊</div><h3 data-t="f10">조사하고 문서로 만들기</h3><p data-t="f10d">여러 사이트를 찾아 읽고 출처와 함께 정리한 뒤, 워드·엑셀·파워포인트·한글 파일로 건넵니다.</p></div>
+      <div class="card"><div class="ic">📊</div><h3 data-t="f10">조사하고 문서로 만들기</h3><p data-t="f10d">여러 사이트를 찾아 읽고 출처와 함께 정리한 뒤, 워드·엑셀·파워포인트·한글 파일로 건넵니다. 만든 문서는 채팅에서 바로 엽니다.</p></div>
       <div class="card"><div class="ic">🗂️</div><h3 data-t="f11">여러 일을 한꺼번에</h3><p data-t="f11d">대화 하나가 작업 하나가 됩니다. 여러 일을 동시에 맡기고, 확인이 필요한 일은 작업 목록에서 바로 승인합니다.</p></div>
-      <div class="card"><div class="ic">✨</div><h3 data-t="f12">쾌적한 기본 브라우저</h3><p data-t="f12d">광고·추적 차단, 분할 화면, 세로 탭, 어두운 테마까지 처음부터 들어 있습니다.</p></div>
+      <div class="card"><div class="ic">✨</div><h3 data-t="f12">쾌적한 기본 브라우저</h3><p data-t="f12d">광고·추적 차단, 분할 화면, 세로 탭, 어두운 테마, 내 마음대로 꾸미는 새 탭까지 처음부터 들어 있습니다.</p></div>
       <div class="card"><div class="ic">🧭</div><h3 data-t="f1">일을 통째로 맡기기</h3><p data-t="f1d">검색, 비교·요약, 양식 입력, 여러 탭을 오가는 일까지 말로 시킵니다.</p></div>
-      <div class="card"><div class="ic">🛡️</div><h3 data-t="f2">중요한 일은 먼저 확인</h3><p data-t="f2d">결제·전송·삭제 전에 허용할지 묻고, 비밀번호는 AI에게 절대 보여 주지 않습니다.</p></div>
+      <div class="card"><div class="ic">🛡️</div><h3 data-t="f2">중요한 일은 먼저 확인</h3><p data-t="f2d">결제·전송·삭제 전, 다른 앱을 여는 링크 앞에서 먼저 묻고, 비밀번호는 AI에게 절대 보여 주지 않습니다.</p></div>
       <div class="card"><div class="ic">🪄</div><h3 data-t="f3">일하는 중에도 방향 바꾸기</h3><p data-t="f3d">뒤쪽 탭에서 일하는 동안 다른 탭을 쓰고, 중간에 지시를 더하거나 직접 넘겨받습니다.</p></div>
       <div class="card"><div class="ic">⏰</div><h3 data-t="f4">예약 자동화</h3><p data-t="f4d">매일 아침 뉴스 요약처럼 같은 일을 정해진 시간에 스스로 합니다.</p></div>
-      <div class="card"><div class="ic">🧠</div><h3 data-t="f5">기억</h3><p data-t="f5d">자주 가는 사이트의 순서, 사람·회사 정보, 내 규칙을 기억해 다음 작업에 씁니다.</p></div>
+      <div class="card"><div class="ic">🧠</div><h3 data-t="f5">기억</h3><p data-t="f5d">자주 가는 사이트의 순서, 사람·회사 정보, 내 규칙을 일을 마칠 때 스스로 기억해 다음 작업에 씁니다.</p></div>
       <div class="card"><div class="ic">📱</div><h3 data-t="f6">텔레그램으로 지시·승인</h3><p data-t="f6d">휴대폰에서 할 일을 보내고, 확인 요청을 버튼으로 승인합니다.</p></div>
       <div class="card"><div class="ic">🔌</div><h3 data-t="f7">구독으로 쓰기</h3><p data-t="f7d">Claude 구독(Claude Code)이나 ChatGPT 구독으로 API 요금 없이 쓸 수 있고, API 키나 Ollama도 됩니다.</p></div>
-      <div class="card"><div class="ic">🧩</div><h3 data-t="f8">크롬 확장과 가져오기</h3><p data-t="f8d">크롬 웹 스토어 확장을 설치하고, 크롬의 북마크·방문 기록·열린 탭을 가져옵니다.</p></div>
-      <div class="card"><div class="ic">🤝</div><h3 data-t="f9">Claude·Cursor·Codex와 연결</h3><p data-t="f9d">MCP로 다른 AI 도구가 이 브라우저를 직접 다루게 할 수 있습니다.</p></div>
+      <div class="card"><div class="ic">🧩</div><h3 data-t="f8">크롬 확장과 가져오기</h3><p data-t="f8d">크롬 웹 스토어 확장을 설치하고, 크롬의 북마크(계정·다른 프로필 포함)·방문 기록·열린 탭을 가져옵니다.</p></div>
+      <div class="card"><div class="ic">🤝</div><h3 data-t="f9">MCP로 양방향 연결</h3><p data-t="f9d">Claude·Cursor·Codex가 이 브라우저를 직접 다루고, 반대로 슬기 에이전트도 외부 MCP 도구를 씁니다.</p></div>
     </div>
   </div>
 </section>
@@ -186,8 +187,9 @@ footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid 
     <h2 data-t="qTitle">자주 묻는 질문</h2>
     <details><summary data-t="q1">무료인가요?</summary><p data-t="a1">네, 브라우저는 무료입니다. AI는 내가 연결한 Claude·ChatGPT 구독이나 API 키를 씁니다. API 키 방식은 쓴 만큼 해당 회사에 요금이 나갑니다.</p></details>
     <details><summary data-t="q2">설치할 때 경고가 떠요.</summary><p data-t="a2">Windows판은 Microsoft Store에서만 제공하며, Microsoft가 서명한 앱이라 경고가 뜨지 않습니다. macOS 설치 파일은 아직 코드 서명 인증서가 없어 경고가 뜹니다. 맥은 시스템 설정 → 개인정보 보호 및 보안에서 "그래도 열기"를 누르고, "손상되었습니다"가 나오면 터미널에서 <code>xattr -cr "/Applications/슬기 브라우저.app"</code>을 한 번 실행합니다.</p></details>
-    <details><summary data-t="q3">업데이트는 어떻게 하나요?</summary><p data-t="a3">Windows(Microsoft Store판)는 Store가 알아서 업데이트합니다. 그 밖에는 새 버전이 나오면 브라우저가 알려 줍니다. 맥과 리눅스는 새 설치 파일을 받는 페이지가 열립니다.</p></details>
+    <details><summary data-t="q3">업데이트는 어떻게 하나요?</summary><p data-t="a3">Windows(Microsoft Store판)는 Store가 알아서 업데이트합니다. Store에 새 버전이 올라오면 브라우저도 알려 주고, 누르면 Store 업데이트 화면이 열립니다. 그 밖에는 새 버전이 나오면 브라우저가 알려 줍니다. 맥과 리눅스는 새 설치 파일을 받는 페이지가 열립니다.</p></details>
     <details><summary data-t="q4">내 정보는 어디로 가나요?</summary><p data-t="a4">슬기 브라우저는 따로 서버를 두지 않습니다. 대화·기록·기억은 내 컴퓨터에 저장되고, 페이지 내용은 내가 고른 AI 서비스로만 보내집니다. 비밀번호는 운영체제 보안 저장소에 암호화되어 AI에게 보이지 않습니다.</p></details>
+    <details><summary data-t="q5">카카오톡·WhatsApp 연결은 안전한가요?</summary><p data-t="a5">아직 실험 기능입니다. 메신저 운영사의 정책에 따라 계정 이용이 제한될 수 있습니다. 꼭 필요할 때만 켜고, 중요한 계정이라면 신중하게 판단해 주세요. 쓰지 않으면 연결하지 않아도 됩니다.</p></details>
     <p><a href="https://github.com/MC-kakadu/sg-browser-releases/blob/main/PRIVACY.md" data-t="privacy">개인정보 처리방침</a></p>
   </div>
 </section>
@@ -202,35 +204,35 @@ footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid 
   const STORE = 'https://apps.microsoft.com/detail/9NS69NSQ51R9'
   const T = {
     en: {
-      name: 'Seulgi Browser', navNew: 'New in 0.9.7', navFeatures: 'Features', navDownload: 'Download', navFaq: 'FAQ',
+      name: 'Seulgi Browser', navNew: "What's new", navFeatures: 'Features', navDownload: 'Download', navFaq: 'FAQ',
       h1: 'Just say it, and the<br><em>AI agent</em><br>does the web work',
       lead: 'Browse as usual, then tell the side panel what you need. The Seulgi agent reads pages, clicks and types to get it done, and can even research several sites and hand you a finished report file. Anything hard to undo, like paying, sending or deleting, it always asks you first.',
-      badge: '0.9.7 · From deep research to ready-made documents →',
-      nEyebrow: 'New in 0.9.7', nTitle: 'From research to a finished report, in one sentence',
-      nSub: '"Research this and turn it into a report." Seulgi searches, reads and organizes, then hands you a file you can open right away. Meanwhile, you keep working in the next pane.',
-      n1: 'Deep research', n1d: 'It goes past a few search snippets. It finds and reads several pages itself and sums them up with sources. Comparison tables show up as real tables.',
-      n2: 'Straight to a document', n2d: 'Turn the findings into Word (docx), Excel (xlsx), PowerPoint (pptx) or Hangul (hwpx) files. No more copying, pasting and fixing formatting.',
-      n3: 'Split view', n3d: 'Right-click a tab to show up to 3 tabs side by side. Keep the agent\'s tab in view while you carry on with your own work.',
-      m1: '🛡️ Built-in ad blocker', m1d: 'Ads and trackers are blocked from the start for cleaner pages. Turn it off per site with the shield button.',
-      m2: '📑 Vertical tabs', m2d: 'Move tabs to a column on the left so titles stay readable, even with many tabs open.',
-      m3: '🗂️ Tidy your files', m3d: 'Create folders, move files and send files to the Recycle Bin in folders you allow. It always asks before removing anything.',
-      m4: '🗃️ Smarter task management', m4d: 'See live previews of task tabs and pin the tasks you use often. Tabs of finished tasks are tidied up for you.',
-      m5: '🖱️ Hand off from any tab', m5d: 'Right-click a tab to add it to the chat or move it to another task.',
-      m6: '🎚️ Agent panel', m6d: 'Choose the reasoning level and see how much context a chat uses. The agent\'s steps stay folded until you open them.',
-      f10: 'Research and write documents', f10d: 'Reads several sites, sums them up with sources, and hands you Word, Excel, PowerPoint or Hangul files.',
+      badge: '0.9.9 · Connect external tools (MCP) and customize the new tab →',
+      nEyebrow: 'New in 0.9.9', nTitle: 'The agent now works with your tools, too',
+      nSub: 'The agent is no longer limited to web pages: it can now use external tools. Open the documents it creates right from the chat, and long tasks keep going without a break.',
+      n1: 'Connect external tools (MCP)', n1d: 'Connect MCP servers in Settings and the agent uses their tools as well. Hand off work inside and outside the browser in one go.',
+      n2: 'KakaoTalk and WhatsApp <span class="tag">Experimental</span>', n2d: 'Ready-made settings let you connect right away. This is still experimental, and depending on the messenger\'s policies your account may be restricted, so please use it with that in mind.',
+      n3: 'Open documents in one click', n3d: 'Word, Excel, PowerPoint and Hangul files the agent creates appear as cards in the chat. Click to open, or choose "Show in folder".',
+      m1: '🖼️ Customize the new tab', m1d: 'Use a solid color, your own photo or a built-in image as the background, and add or edit shortcuts.',
+      m2: '🧠 Automatic memory', m2d: 'In ChatGPT, API key and Ollama modes too, the agent saves useful facts when it finishes a task.',
+      m3: '♾️ Long chats keep going', m3d: 'When a chat gets long, the earlier part is summarized so long tasks are not cut off.',
+      m4: '🚪 External app links', m4d: 'When a page tries to open another app like the Store, Mail or Zoom, it asks first and blocks unsafe links.',
+      m5: '🔖 Better bookmark import', m5d: 'Imports bookmarks saved to your Chrome account and from other profiles. Chromium is supported too.',
+      m6: '👀 Easier to read', m6d: 'Higher text contrast, and screen readers can now read buttons and tabs.',
+      f10: 'Research and write documents', f10d: 'Reads several sites, sums them up with sources, and hands you Word, Excel, PowerPoint or Hangul files that open right from the chat.',
       f11: 'Many tasks at once', f11d: 'Every chat is a task. Run several at once and approve what needs you right from the task list.',
-      f12: 'A pleasant everyday browser', f12d: 'Ad and tracker blocking, split view, vertical tabs and a dark theme, all built in.',
+      f12: 'A pleasant everyday browser', f12d: 'Ad and tracker blocking, split view, vertical tabs, a dark theme and a new tab you can make your own, all built in.',
       download: 'Download', otherOs: 'Other platforms →', free: 'Free', platforms: 'Windows · macOS · Linux',
       fTitle: 'What it can do', fSub: 'The AI runs on the account you connect. Seulgi Browser has no servers of its own, so your chats and history stay on your computer.',
       f1: 'Hand off whole tasks', f1d: 'Search, compare and summarize, fill in forms, work across tabs, all in plain words.',
-      f2: 'Asks before it matters', f2d: 'It asks before paying, sending or deleting, and never shows your passwords to the AI.',
+      f2: 'Asks before it matters', f2d: 'It asks before paying, sending, deleting or opening another app, and never shows your passwords to the AI.',
       f3: 'Steer while it works', f3d: 'Keep using other tabs while it works in the background, add instructions, or take over.',
       f4: 'Scheduled automations', f4d: 'Repeat tasks on a schedule, like a morning news summary.',
-      f5: 'Memory', f5d: 'Remembers site procedures, people, companies and your rules for next time.',
+      f5: 'Memory', f5d: 'Remembers site procedures, people, companies and your rules when it finishes a task, and uses them next time.',
       f6: 'Instruct and approve from Telegram', f6d: 'Send tasks from your phone and approve confirmations with a button.',
       f7: 'Use your subscription', f7d: 'Works with a Claude (Claude Code) or ChatGPT subscription without API charges, or with an API key or Ollama.',
-      f8: 'Chrome extensions and import', f8d: 'Install Chrome Web Store extensions and import Chrome bookmarks, history and open tabs.',
-      f9: 'Works with Claude, Cursor and Codex', f9d: 'Let other AI tools operate this browser through MCP.',
+      f8: 'Chrome extensions and import', f8d: 'Install Chrome Web Store extensions and import Chrome bookmarks (including account and other profiles), history and open tabs.',
+      f9: 'Two-way MCP connections', f9d: 'Claude, Cursor and Codex can operate this browser, and the Seulgi agent can use external MCP tools.',
       sTitle: 'Take a look', sSub: 'The app follows your PC language: Korean on Korean systems, English everywhere else.',
       c1: 'Compares products on the page and recommends one', c2: 'Asks you to allow or deny before paying', c3: 'Choose how the agent connects to AI', c4: 'New tab, agent panel and tab groups', c5: 'Run several tasks at once and follow them in the task list', c6: 'Dark theme and accent colors',
       dTitle: 'Download', dSub: 'Windows: Microsoft Store only. macOS and Linux: GitHub Releases.', allFiles: 'Release page',
@@ -241,8 +243,9 @@ footer{color:var(--sub);font-size:14px;padding:32px 0 48px;border-top:1px solid 
       deb: 'Linux (Ubuntu, Debian)', rpm: 'Linux (Fedora, openSUSE, etc.)',
       qTitle: 'FAQ', q1: 'Is it free?', a1: 'Yes, the browser is free. The AI uses the Claude or ChatGPT subscription or API key you connect. With an API key, that company charges you for what you use.',
       q2: 'I get a warning when installing.', a2: 'The Windows version is only available from the Microsoft Store. It is signed by Microsoft, so there is no warning. The macOS installer has no code signing certificate yet, so macOS shows a warning. On a Mac, click "Open Anyway" in System Settings → Privacy & Security. If it says the app is damaged, run <code>xattr -cr "/Applications/슬기 브라우저.app"</code> once in Terminal.',
-      q3: 'How do updates work?', a3: 'On Windows, the Microsoft Store keeps it up to date. Otherwise the browser tells you when a new version is out. On Mac and Linux, it opens the page to download the new installer.',
+      q3: 'How do updates work?', a3: 'On Windows, the Microsoft Store keeps it up to date. The browser also tells you when a new version reaches the Store, and one click opens the update page. Otherwise the browser tells you when a new version is out. On Mac and Linux, it opens the page to download the new installer.',
       q4: 'Where does my data go?', a4: 'Seulgi Browser runs no servers of its own. Chats, history and memories are stored on your computer, and page content is sent only to the AI service you choose. Passwords are encrypted in your OS secure storage and never shown to the AI.',
+      q5: 'Is the KakaoTalk and WhatsApp connection safe?', a5: 'It is still experimental. Depending on the messenger\'s policies, your account may be restricted. Turn it on only when you need it, and think carefully if it is an important account. You do not have to connect it at all.',
       privacy: 'Privacy policy', foot: '© 2026 WeCree · Seulgi Browser',
       osWin: 'from Microsoft Store', osMacArm: 'for Mac (Apple silicon)', osMacX64: 'for Mac (Intel)', osDeb: 'for Linux (.deb)', osRpm: 'for Linux (.rpm)', title: 'Seulgi Browser · The browser with an AI agent', version: 'Version'
     },
